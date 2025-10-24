@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Agence Web - MSKCREATION</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="icon.jpeg">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+  <!-- 
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  -->
+  
+
+</head>
+<body>
+  <app-root></app-root>
+</body>
+
+<script>
+    const sections = document.querySelectorAll('section');
+const navLinks = document.querySelectorAll('.scroll-link');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 70; // ajuster selon header
+    if (scrollY >= sectionTop) {
+      current = section.getAttribute('id');
+    }
+  });
+
+  navLinks.forEach(link => {
+    link.classList.remove('text-emerald-600', 'font-bold');
+    if (link.getAttribute('href') === `#${current}`) {
+      link.classList.add('text-emerald-600', 'font-bold');
+    }
+  });
+});
+
+</script>
+
+</html>

@@ -1,0 +1,192 @@
+<section id="faq" class="py-20 bg-gradient-to-br from-blue-50 to-violet-50 overflow-hidden relative">
+  <!-- Effets d'arrière-plan animés -->
+  <div class="absolute -top-24 -left-24 w-64 h-64 bg-blue-200 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-blob"></div>
+  <div class="absolute top-32 -right-32 w-72 h-72 bg-violet-200 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-blob animation-delay-2000"></div>
+  <div class="absolute -bottom-24 left-1/3 w-80 h-80 bg-purple-200 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-blob animation-delay-4000"></div>
+
+  <div class="max-w-4xl mx-auto px-4 relative z-10">
+    <!-- En-tête -->
+    <div class="text-center mb-16">
+      <h1 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 to-violet-600 text-transparent bg-clip-text mb-4">
+        Questions fréquentes
+      </h1>
+      <p class="text-gray-600 max-w-xl mx-auto text-lg font-light">
+        Découvrez les réponses aux questions les plus posées par nos clients
+      </p>
+      <div class="h-1 w-20 bg-gradient-to-r from-blue-500 to-violet-500 mx-auto mt-6 rounded-full"></div>
+    </div>
+
+    <!-- Questions -->
+    <div class="space-y-4">
+      <!-- Question 1 -->
+      <div class="faq-item overflow-hidden bg-white bg-opacity-80 backdrop-blur-sm rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-100"
+           (click)="toggleFaq(0)">
+        <div class="faq-header flex justify-between items-center px-6 py-5 cursor-pointer group">
+          <div class="flex items-center space-x-4">
+            <div class="w-1.5 h-10 bg-gradient-to-b from-blue-500 to-violet-600 rounded-full"></div>
+            <h3 class="text-lg font-semibold text-gray-800 group-hover:text-blue-600 transition-colors duration-300">
+              Comment fonctionne votre service?
+            </h3>
+          </div>
+          <div class="faq-icon text-gray-400 transition-transform duration-300 group-hover:text-blue-500"
+               [class.rotate-180]="openFaqIndex === 0">
+            <i class="ri-arrow-down-s-line ri-lg"></i>
+          </div>
+        </div>
+        <div class="faq-content transition-all duration-300 overflow-hidden bg-white bg-opacity-60"
+             [class.max-h-0]="openFaqIndex !== 0"
+             [class.opacity-0]="openFaqIndex !== 0"
+             [class.max-h-96]="openFaqIndex === 0"
+             [class.opacity-100]="openFaqIndex === 0">
+          <div class="px-6 pb-6 pt-2">
+            <div class="pl-5 border-l-2 border-blue-200">
+              <p class="text-gray-600 leading-relaxed">
+                Notre service fonctionne en trois étapes simples : consultation initiale pour comprendre vos objectifs, 
+                analyse approfondie de vos besoins spécifiques, et mise en place d'une solution digitale personnalisée 
+                adaptée à votre entreprise.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="faq-item overflow-hidden bg-white bg-opacity-80 backdrop-blur-sm rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-100"
+           (click)="toggleFaq(1)">
+        <div class="faq-header flex justify-between items-center px-6 py-5 cursor-pointer group">
+          <div class="flex items-center space-x-4">
+            <div class="w-1.5 h-10 bg-gradient-to-b from-violet-500 to-purple-600 rounded-full"></div>
+            <h3 class="text-lg font-semibold text-gray-800 group-hover:text-violet-600 transition-colors duration-300">
+              Quels sont vos tarifs?
+            </h3>
+          </div>
+          <div class="faq-icon text-gray-400 transition-transform duration-300 group-hover:text-violet-500"
+               [class.rotate-180]="openFaqIndex === 1">
+            <i class="ri-arrow-down-s-line ri-lg"></i>
+          </div>
+        </div>
+        <div class="faq-content transition-all duration-300 overflow-hidden bg-white bg-opacity-60"
+             [class.max-h-0]="openFaqIndex !== 1"
+             [class.opacity-0]="openFaqIndex !== 1"
+             [class.max-h-96]="openFaqIndex === 1"
+             [class.opacity-100]="openFaqIndex === 1">
+          <div class="px-6 pb-6 pt-2">
+            <div class="pl-5 border-l-2 border-violet-200">
+              <p class="text-gray-600 leading-relaxed">
+                Nos tarifs sont adaptés à chaque projet. Nous proposons des forfaits flexibles pour la gestion des réseaux sociaux, 
+                la création de contenu et le développement web. Contactez-nous pour un devis personnalisé selon vos besoins spécifiques.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="faq-item overflow-hidden bg-white bg-opacity-80 backdrop-blur-sm rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-100"
+           (click)="toggleFaq(2)">
+        <div class="faq-header flex justify-between items-center px-6 py-5 cursor-pointer group">
+          <div class="flex items-center space-x-4">
+            <div class="w-1.5 h-10 bg-gradient-to-b from-purple-500 to-blue-600 rounded-full"></div>
+            <h3 class="text-lg font-semibold text-gray-800 group-hover:text-purple-600 transition-colors duration-300">
+              Quel soutien offrez-vous après la mise en place?
+            </h3>
+          </div>
+          <div class="faq-icon text-gray-400 transition-transform duration-300 group-hover:text-purple-500"
+               [class.rotate-180]="openFaqIndex === 2">
+            <i class="ri-arrow-down-s-line ri-lg"></i>
+          </div>
+        </div>
+        <div class="faq-content transition-all duration-300 overflow-hidden bg-white bg-opacity-60"
+             [class.max-h-0]="openFaqIndex !== 2"
+             [class.opacity-0]="openFaqIndex !== 2"
+             [class.max-h-96]="openFaqIndex === 2"
+             [class.opacity-100]="openFaqIndex === 2">
+          <div class="px-6 pb-6 pt-2">
+            <div class="pl-5 border-l-2 border-purple-200">
+              <p class="text-gray-600 leading-relaxed">
+                Nous offrons un support continu et un suivi personnalisé après la livraison de votre projet. 
+                Notre équipe reste disponible pour les mises à jour, l'optimisation et toute question technique. 
+                Nous garantissons également une formation complète pour une prise en main autonome.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Question 4 -->
+      <div class="faq-item overflow-hidden bg-white bg-opacity-80 backdrop-blur-sm rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-100"
+           (click)="toggleFaq(3)">
+        <div class="faq-header flex justify-between items-center px-6 py-5 cursor-pointer group">
+          <div class="flex items-center space-x-4">
+            <div class="w-1.5 h-10 bg-gradient-to-b from-blue-600 to-violet-600 rounded-full"></div>
+            <h3 class="text-lg font-semibold text-gray-800 group-hover:text-blue-600 transition-colors duration-300">
+              Quelles technologies utilisez-vous?
+            </h3>
+          </div>
+          <div class="faq-icon text-gray-400 transition-transform duration-300 group-hover:text-blue-500"
+               [class.rotate-180]="openFaqIndex === 3">
+            <i class="ri-arrow-down-s-line ri-lg"></i>
+          </div>
+        </div>
+        <div class="faq-content transition-all duration-300 overflow-hidden bg-white bg-opacity-60"
+             [class.max-h-0]="openFaqIndex !== 3"
+             [class.opacity-0]="openFaqIndex !== 3"
+             [class.max-h-96]="openFaqIndex === 3"
+             [class.opacity-100]="openFaqIndex === 3">
+          <div class="px-6 pb-6 pt-2">
+            <div class="pl-5 border-l-2 border-blue-200">
+              <p class="text-gray-600 leading-relaxed">
+                Nous utilisons les technologies les plus modernes et performantes : Angular/React pour le frontend, 
+                Node.js pour le backend, et des solutions cloud avancées. Pour les réseaux sociaux, nous maîtrisons 
+                tous les outils d'analyse et de gestion de contenu professionnels.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Question 5 -->
+      <div class="faq-item overflow-hidden bg-white bg-opacity-80 backdrop-blur-sm rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-100"
+           (click)="toggleFaq(4)">
+        <div class="faq-header flex justify-between items-center px-6 py-5 cursor-pointer group">
+          <div class="flex items-center space-x-4">
+            <div class="w-1.5 h-10 bg-gradient-to-b from-violet-600 to-purple-700 rounded-full"></div>
+            <h3 class="text-lg font-semibold text-gray-800 group-hover:text-violet-600 transition-colors duration-300">
+              Comment protégez-vous mes données?
+            </h3>
+          </div>
+          <div class="faq-icon text-gray-400 transition-transform duration-300 group-hover:text-violet-500"
+               [class.rotate-180]="openFaqIndex === 4">
+            <i class="ri-arrow-down-s-line ri-lg"></i>
+          </div>
+        </div>
+        <div class="faq-content transition-all duration-300 overflow-hidden bg-white bg-opacity-60"
+             [class.max-h-0]="openFaqIndex !== 4"
+             [class.opacity-0]="openFaqIndex !== 4"
+             [class.max-h-96]="openFaqIndex === 4"
+             [class.opacity-100]="openFaqIndex === 4">
+          <div class="px-6 pb-6 pt-2">
+            <div class="pl-5 border-l-2 border-violet-200">
+              <p class="text-gray-600 leading-relaxed">
+                La sécurité de vos données est notre priorité absolue. Nous utilisons un chiffrement de bout en bout, 
+                des protocoles de sécurité avancés et respectons rigoureusement le RGPD. Vos informations sont stockées 
+                sur des serveurs sécurisés et nous garantissons une confidentialité totale.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="flex justify-center mt-12">
+      <div class="inline-flex items-center px-6 py-3 bg-white bg-opacity-70 backdrop-blur-sm rounded-full shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-200">
+        <span class="text-gray-600 font-medium">Une autre question ? </span>
+        <!-- Utilisez href si RouterModule n'est pas configuré -->
+        <a href="#contact" class="ml-2 bg-gradient-to-r from-blue-600 to-violet-600 text-transparent bg-clip-text font-semibold hover:from-blue-700 hover:to-violet-700 transition-all duration-300">
+          Contactez-nous
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

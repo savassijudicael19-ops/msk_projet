@@ -1,0 +1,154 @@
+
+<div class="min-h-screen bg-white">
+  <!-- Header / Navigation  -->
+  <app-header></app-header>
+ 
+  <!-- Sections principales -->
+  <main>
+   
+    <app-home id="accueil"></app-home>
+    <app-services id="expertises"></app-services>
+    <app-about id="realisations"></app-about>
+    <!--     <app-portfolio id="portfolio"></app-portfolio> -->
+    <app-faq id="faq" ngSkipHydration></app-faq>
+
+    <app-contact id="contact"></app-contact>
+
+    
+  </main>
+  
+ <footer class="bg-[#0B1120] text-gray-300 py-16">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+      <!-- Logo et description -->
+      <div class="lg:col-span-1">
+        <div class="flex items-center space-x-3 mb-6">
+          <img src="image2.webp" alt="MSK Création Logo" class="h-12 w-auto">
+        </div>
+        <p class="text-gray-400 text-sm mb-6 leading-relaxed">
+          MSK Création est une agence web spécialisée dans la création digitale qui accompagne votre projet de A à Z.
+        </p>
+        <!-- Réseaux sociaux -->
+        <div class="flex gap-3">
+          <a href="https://www.instagram.com/mskcreation.io/" class="w-10 h-10 rounded-xl bg-gradient-to-r from-blue-600 to-violet-600 hover:from-blue-700 hover:to-violet-700 flex items-center justify-center transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+            <i class="ri-instagram-line text-white ri-lg"></i>
+          </a>
+          <a href="#" class="w-10 h-10 rounded-xl bg-gradient-to-r from-blue-600 to-violet-600 hover:from-blue-700 hover:to-violet-700 flex items-center justify-center transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+            <i class="ri-facebook-fill text-white ri-lg"></i>
+          </a>
+          <a href="#" class="w-10 h-10 rounded-xl bg-gradient-to-r from-blue-600 to-violet-600 hover:from-blue-700 hover:to-violet-700 flex items-center justify-center transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+            <i class="ri-linkedin-fill text-white ri-lg"></i>
+          </a>
+          <a href="#" class="w-10 h-10 rounded-xl bg-gradient-to-r from-blue-600 to-violet-600 hover:from-blue-700 hover:to-violet-700 flex items-center justify-center transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+            <i class="ri-twitter-x-line text-white ri-lg"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="text-white font-semibold text-lg mb-6 border-b border-blue-500/30 pb-2">Contact</h4>
+        <div class="space-y-4 text-sm">
+          <div class="flex items-center">
+            <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-violet-600 rounded-lg flex items-center justify-center text-white mr-3">
+              <i class="ri-phone-line ri-sm"></i>
+            </div>
+            <p class="text-gray-400">+33 7 51 32 52 38</p>
+          </div>
+          <div class="flex items-center">
+            <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-violet-600 rounded-lg flex items-center justify-center text-white mr-3">
+              <i class="ri-mail-line ri-sm"></i>
+            </div>
+            <p class="text-gray-400">Mathieu.diarra@mskcreation.net</p>
+          </div>
+          <div class="flex items-center">
+            <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-violet-600 rounded-lg flex items-center justify-center text-white mr-3">
+              <i class="ri-mail-line ri-sm"></i>
+            </div>
+            <p class="text-gray-400">contact@mskcreation.net</p>
+          </div>
+          <div class="flex items-center">
+            <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-violet-600 rounded-lg flex items-center justify-center text-white mr-3">
+              <i class="ri-map-pin-line ri-sm"></i>
+            </div>
+            <p class="text-gray-400">Paris, France</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="text-white font-semibold text-lg mb-6 border-b border-blue-500/30 pb-2">Services</h4>
+        <ul class="space-y-3 text-sm">
+          <li>
+            <a href="#expertises" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 flex items-center">
+              <i class="ri-arrow-right-s-line ri-sm mr-2 text-blue-500"></i>
+              Gestion des Réseaux sociaux
+            </a>
+          </li>
+          <li>
+            <a href="#expertises" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 flex items-center">
+              <i class="ri-arrow-right-s-line ri-sm mr-2 text-blue-500"></i>
+              Design et Branding
+            </a>
+          </li>
+          <li>
+            <a href="#expertises" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 flex items-center">
+              <i class="ri-arrow-right-s-line ri-sm mr-2 text-blue-500"></i>
+              Conception Web
+            </a>
+          </li>
+          <li>
+            <a href="#expertises" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 flex items-center">
+              <i class="ri-arrow-right-s-line ri-sm mr-2 text-blue-500"></i>
+              Création de contenu
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Navigation -->
+      <div>
+        <h4 class="text-white font-semibold text-lg mb-6 border-b border-blue-500/30 pb-2">Navigation</h4>
+        <ul class="space-y-3 text-sm">
+          <li>
+            <a href="#accueil" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 flex items-center">
+              <i class="ri-arrow-right-s-line ri-sm mr-2 text-blue-500"></i>
+              Accueil
+            </a>
+          </li>
+          <li>
+            <a href="#expertises" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 flex items-center">
+              <i class="ri-arrow-right-s-line ri-sm mr-2 text-blue-500"></i>
+              Expertises
+            </a>
+          </li>
+          <li>
+            <a href="#realisations" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 flex items-center">
+              <i class="ri-arrow-right-s-line ri-sm mr-2 text-blue-500"></i>
+              Réalisations
+            </a>
+          </li>
+          <li>
+            <a href="#faq" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 flex items-center">
+              <i class="ri-arrow-right-s-line ri-sm mr-2 text-blue-500"></i>
+              FAQ
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 flex items-center">
+              <i class="ri-arrow-right-s-line ri-sm mr-2 text-blue-500"></i>
+              Contact
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="mt-12 pt-6 border-t border-gray-800 text-center text-sm text-gray-500">
+      © 2025 MSK Création. Tous droits réservés.
+    </div>
+  </div>
+</footer>
+</div>
